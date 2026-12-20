@@ -39,7 +39,7 @@ Nobody writes features here by hand. Each feature is a GitHub issue; the factory
 
 | # | Feature | Status |
 |---|---|---|
-| 1 | Note storage (`notes.store.NoteStore`) | planned |
+| 1 | Note storage (`notes.store.NoteStore`) | done |
 | 2 | Command line: `add`, `list`, `show`, `delete` | planned |
 | 3 | Edit notes | planned |
 | 4 | Search notes | planned |
