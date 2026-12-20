@@ -5,9 +5,13 @@ A simple command-line note-taking app, built feature by feature by the
 
 ```bash
 python3 -m notes --version
+python3 -m notes add "Title" "Body text"
+python3 -m notes list
+python3 -m notes show 1
+python3 -m notes delete 1
 ```
 
-More commands arrive as features are delivered (see [Roadmap](#roadmap)).
+Notes are stored in `$NOTES_FILE`, or `~/.notes.json` when it is not set.
 
 ## How this repository is built
 
@@ -40,7 +44,7 @@ Nobody writes features here by hand. Each feature is a GitHub issue; the factory
 | # | Feature | Status |
 |---|---|---|
 | 1 | Note storage (`notes.store.NoteStore`) | done |
-| 2 | Command line: `add`, `list`, `show`, `delete` | planned |
+| 2 | Command line: `add`, `list`, `show`, `delete` | done |
 | 3 | Edit notes | planned |
 | 4 | Search notes | planned |
 | 5 | Tag notes | planned |
